@@ -1,6 +1,6 @@
 {
   "activated_at_ms": 1794218819777,
-  "last_signal_hour_ms": 1797462000000,
+  "last_signal_hour_ms": 1797552000000,
   "ledger": [
     {
       "action": "flat",
@@ -334,63 +334,29 @@
       "signal_observed_ms": 1797462522955,
       "signal_type": "momentum_baseline_not_ai",
       "status": "flat"
+    },
+    {
+      "action": "flat",
+      "cost_log_pnl_proxy": 0.0,
+      "entry_observed_ms": null,
+      "entry_price": null,
+      "exit_observed_ms": null,
+      "exit_price": null,
+      "gross_log_pnl_proxy": 0.0,
+      "id": "BTCUSDT-2026-12-18T00:00:00Z",
+      "momentum_1h": -0.019548737709204844,
+      "net_log_pnl_proxy": 0.0,
+      "one_hour_prior_close": 45737.48,
+      "signal_candle_close": 44843.37,
+      "signal_candle_close_ms": 1797552000000,
+      "signal_observed_ms": 1797552251172,
+      "signal_type": "momentum_baseline_not_ai",
+      "status": "flat"
     }
   ],
   "market": {
-    "closed_candle_at_ms": 1797540300000,
+    "closed_candle_at_ms": 1797552000000,
     "last_96_closes": [
-      [
-        1797454800000,
-        43832.99
-      ],
-      [
-        1797455700000,
-        43843.67
-      ],
-      [
-        1797456600000,
-        43960.42
-      ],
-      [
-        1797457500000,
-        44023.66
-      ],
-      [
-        1797458400000,
-        43976.55
-      ],
-      [
-        1797459300000,
-        44103.95
-      ],
-      [
-        1797460200000,
-        44127.71
-      ],
-      [
-        1797461100000,
-        44100.08
-      ],
-      [
-        1797462000000,
-        43916.54
-      ],
-      [
-        1797462900000,
-        43974.47
-      ],
-      [
-        1797463800000,
-        44008.79
-      ],
-      [
-        1797464700000,
-        43973.74
-      ],
-      [
-        1797465600000,
-        44038.03
-      ],
       [
         1797466500000,
         44028.0
@@ -722,19 +688,71 @@
       [
         1797540300000,
         46134.02
+      ],
+      [
+        1797541200000,
+        46113.68
+      ],
+      [
+        1797542100000,
+        46007.75
+      ],
+      [
+        1797543000000,
+        46009.1
+      ],
+      [
+        1797543900000,
+        45925.62
+      ],
+      [
+        1797544800000,
+        45990.49
+      ],
+      [
+        1797545700000,
+        45840.32
+      ],
+      [
+        1797546600000,
+        45623.02
+      ],
+      [
+        1797547500000,
+        45787.11
+      ],
+      [
+        1797548400000,
+        45737.48
+      ],
+      [
+        1797549300000,
+        45469.16
+      ],
+      [
+        1797550200000,
+        45244.37
+      ],
+      [
+        1797551100000,
+        44829.36
+      ],
+      [
+        1797552000000,
+        44843.37
       ]
     ],
-    "last_candle_close": 46134.02,
-    "last_trade_price_at_observation": 46102.9,
-    "observed_at_ms": 1797540631869,
+    "last_candle_close": 44843.37,
+    "last_trade_price_at_observation": 45086.87,
+    "observed_at_ms": 1797552251172,
     "source": "Binance public 15m klines + BTCUSDT spot ticker (unauthenticated)"
   },
   "metrics": {
     "closed_longs": 9,
-    "decisions": 18,
+    "decisions": 19,
     "illustrative_cost_assumption_per_side": 0.0005,
     "net_log_pnl_proxy": -0.08206440492690874,
-    "no_trade_decisions": 9
+    "no_trade_decisions": 10
   },
   "notes": "Hypothetical paper observations, not trades or model forecasts.",
   "open_trade": null,
@@ -744,6 +762,6 @@
   "strategy_type": "non_ai_baseline",
   "symbol": "BTCUSDT",
   "transaction_cost_per_side": 0.0005,
-  "updated_at_ms": 1797540631869,
+  "updated_at_ms": 1797552251172,
   "venue": "Binance spot"
 }
