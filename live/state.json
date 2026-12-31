@@ -1,6 +1,6 @@
 {
   "activated_at_ms": 1794218819777,
-  "last_signal_hour_ms": 1798599600000,
+  "last_signal_hour_ms": 1798696800000,
   "ledger": [
     {
       "action": "flat",
@@ -483,111 +483,29 @@
       "signal_observed_ms": 1798600217812,
       "signal_type": "momentum_baseline_not_ai",
       "status": "closed"
+    },
+    {
+      "action": "long",
+      "cost_log_pnl_proxy": null,
+      "entry_observed_ms": 1798697082545,
+      "entry_price": 51379.21,
+      "exit_observed_ms": null,
+      "exit_price": null,
+      "gross_log_pnl_proxy": null,
+      "id": "BTCUSDT-2026-12-31T06:00:00Z",
+      "momentum_1h": 0.0011604704812135935,
+      "net_log_pnl_proxy": null,
+      "one_hour_prior_close": 51358.48,
+      "signal_candle_close": 51418.08,
+      "signal_candle_close_ms": 1798696800000,
+      "signal_observed_ms": 1798697082545,
+      "signal_type": "momentum_baseline_not_ai",
+      "status": "open"
     }
   ],
   "market": {
-    "closed_candle_at_ms": 1798674300000,
+    "closed_candle_at_ms": 1798696800000,
     "last_96_closes": [
-      [
-        1798588800000,
-        48074.98
-      ],
-      [
-        1798589700000,
-        48095.99
-      ],
-      [
-        1798590600000,
-        48094.0
-      ],
-      [
-        1798591500000,
-        48168.65
-      ],
-      [
-        1798592400000,
-        48193.16
-      ],
-      [
-        1798593300000,
-        48050.22
-      ],
-      [
-        1798594200000,
-        48226.77
-      ],
-      [
-        1798595100000,
-        48293.92
-      ],
-      [
-        1798596000000,
-        48180.91
-      ],
-      [
-        1798596900000,
-        48208.68
-      ],
-      [
-        1798597800000,
-        48430.65
-      ],
-      [
-        1798598700000,
-        48134.1
-      ],
-      [
-        1798599600000,
-        48230.9
-      ],
-      [
-        1798600500000,
-        48332.98
-      ],
-      [
-        1798601400000,
-        48243.52
-      ],
-      [
-        1798602300000,
-        48147.47
-      ],
-      [
-        1798603200000,
-        47896.45
-      ],
-      [
-        1798604100000,
-        47887.99
-      ],
-      [
-        1798605000000,
-        47999.85
-      ],
-      [
-        1798605900000,
-        47950.0
-      ],
-      [
-        1798606800000,
-        47929.45
-      ],
-      [
-        1798607700000,
-        48412.55
-      ],
-      [
-        1798608600000,
-        48712.56
-      ],
-      [
-        1798609500000,
-        48686.97
-      ],
-      [
-        1798610400000,
-        48678.95
-      ],
       [
         1798611300000,
         48706.14
@@ -871,28 +789,132 @@
       [
         1798674300000,
         49809.42
+      ],
+      [
+        1798675200000,
+        49999.98
+      ],
+      [
+        1798676100000,
+        49972.73
+      ],
+      [
+        1798677000000,
+        50694.08
+      ],
+      [
+        1798677900000,
+        50947.1
+      ],
+      [
+        1798678800000,
+        51037.86
+      ],
+      [
+        1798679700000,
+        51458.09
+      ],
+      [
+        1798680600000,
+        51462.77
+      ],
+      [
+        1798681500000,
+        50795.11
+      ],
+      [
+        1798682400000,
+        50855.01
+      ],
+      [
+        1798683300000,
+        50894.54
+      ],
+      [
+        1798684200000,
+        51011.44
+      ],
+      [
+        1798685100000,
+        50921.95
+      ],
+      [
+        1798686000000,
+        51014.98
+      ],
+      [
+        1798686900000,
+        50773.0
+      ],
+      [
+        1798687800000,
+        50861.09
+      ],
+      [
+        1798688700000,
+        51060.22
+      ],
+      [
+        1798689600000,
+        51128.1
+      ],
+      [
+        1798690500000,
+        51249.99
+      ],
+      [
+        1798691400000,
+        51110.29
+      ],
+      [
+        1798692300000,
+        51230.0
+      ],
+      [
+        1798693200000,
+        51358.48
+      ],
+      [
+        1798694100000,
+        51308.15
+      ],
+      [
+        1798695000000,
+        51180.0
+      ],
+      [
+        1798695900000,
+        51246.04
+      ],
+      [
+        1798696800000,
+        51418.08
       ]
     ],
-    "last_candle_close": 49809.42,
-    "last_trade_price_at_observation": 49973.9,
-    "observed_at_ms": 1798675136367,
+    "last_candle_close": 51418.08,
+    "last_trade_price_at_observation": 51379.21,
+    "observed_at_ms": 1798697082545,
     "source": "Binance public 15m klines + BTCUSDT spot ticker (unauthenticated)"
   },
   "metrics": {
     "closed_longs": 14,
-    "decisions": 26,
+    "decisions": 27,
     "illustrative_cost_assumption_per_side": 0.0005,
     "net_log_pnl_proxy": -0.07674786960859697,
     "no_trade_decisions": 12
   },
   "notes": "Hypothetical paper observations, not trades or model forecasts.",
-  "open_trade": null,
+  "open_trade": {
+    "entry_observed_ms": 1798697082545,
+    "entry_price": 51379.21,
+    "id": "BTCUSDT-2026-12-31T06:00:00Z"
+  },
   "schema_version": 1,
-  "status": "monitoring_flat",
+  "status": "paper_long_open",
   "strategy": "btc_spot_momentum4_long_flat_baseline_v1",
   "strategy_type": "non_ai_baseline",
   "symbol": "BTCUSDT",
   "transaction_cost_per_side": 0.0005,
-  "updated_at_ms": 1798675136367,
+  "updated_at_ms": 1798697082545,
   "venue": "Binance spot"
 }
